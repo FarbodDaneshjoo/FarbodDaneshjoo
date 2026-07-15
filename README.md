@@ -1,16 +1,44 @@
-## Hi there 👋
+# 👋 Hi, I'm Farbod Daneshjoo
 
-<!--
-**FarbodDaneshjoo/FarbodDaneshjoo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+<img src="https://capsule-render.vercel.app/api?type=waving&color=7c3aed&height=200&section=header&text=Farbod%20Daneshjoo&fontSize=50&fontColor=ffffff"/>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+
+## 💻 Software Developer | Open Source Contributor
+
+
+I build software, explore Artificial Intelligence,
+and create practical projects with Python.
+
+I enjoy learning new technologies,
+solving problems and contributing to the developer community.
+
+
+
+---
+
+## 🚀 About Me
+
+
+- 🐍 Python Developer
+- 🤖 Exploring Artificial Intelligence
+- 🌎 Open Source Contributor
+- ⚙️ Building automation tools
+- 📚 Always learning new technologies
+
+
+
+---
+
+## 🧠 Current Focus
+
+
+```text
+Python              ██████████ 90%
+
+Artificial AI       ████████░░ 80%
+
+Open Source         ███████░░░ 70%
+
+Automation          ████████░░ 80%
