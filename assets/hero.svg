@@ -1,57 +1,110 @@
-<svg width="1600" height="500" viewBox="0 0 1600 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1600" height="600" viewBox="0 0 1600 600"
+     xmlns="http://www.w3.org/2000/svg">
 
   <defs>
 
-    <linearGradient id="bg" x1="0" y1="0" x2="1600" y2="500">
-      <stop offset="0%" stop-color="#0F172A"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B1220"/>
       <stop offset="100%" stop-color="#111827"/>
     </linearGradient>
 
-    <linearGradient id="accent" x1="0" y1="0" x2="400" y2="0">
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#2563EB"/>
-      <stop offset="100%" stop-color="#60A5FA"/>
+      <stop offset="100%" stop-color="#7AA2F7"/>
     </linearGradient>
 
-    <filter id="glow">
-      <feGaussianBlur stdDeviation="20" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
+    <radialGradient id="glow" cx="50%" cy="50%" r="60%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0"/>
+    </radialGradient>
+
+    <filter id="blur">
+      <feGaussianBlur stdDeviation="60"/>
     </filter>
 
   </defs>
 
   <!-- Background -->
 
-  <rect width="1600" height="500" rx="32" fill="url(#bg)"/>
+  <rect width="1600" height="600" fill="url(#bg)"/>
 
-  <!-- Decorative circles -->
+  <!-- Glow -->
 
-  <circle cx="1450" cy="80" r="120"
-      fill="#2563EB"
-      opacity="0.10"/>
+  <circle
+      cx="1320"
+      cy="120"
+      r="260"
+      fill="url(#glow)"
+      filter="url(#blur)"/>
 
-  <circle cx="150" cy="420" r="180"
-      fill="#60A5FA"
-      opacity="0.06"/>
+  <circle
+      cx="220"
+      cy="520"
+      r="220"
+      fill="url(#glow)"
+      filter="url(#blur)"/>
 
-  <!-- Logo -->
+  <!-- Grid -->
+
+  <g opacity="0.05">
+
+    <path d="M0 100 H1600"/>
+    <path d="M0 200 H1600"/>
+    <path d="M0 300 H1600"/>
+    <path d="M0 400 H1600"/>
+    <path d="M0 500 H1600"/>
+
+    <path d="M200 0 V600"/>
+    <path d="M400 0 V600"/>
+    <path d="M600 0 V600"/>
+    <path d="M800 0 V600"/>
+    <path d="M1000 0 V600"/>
+    <path d="M1200 0 V600"/>
+    <path d="M1400 0 V600"/>
+
+  </g>
+
+  <!-- Logo Card -->
+
+  <rect
+      x="120"
+      y="120"
+      width="260"
+      height="260"
+      rx="36"
+      fill="#111827"
+      stroke="#1E293B"
+      stroke-width="2"/>
 
   <image
       href="logo.svg"
-      x="90"
-      y="90"
-      width="220"
-      height="220"/>
+      x="165"
+      y="165"
+      width="170"
+      height="170"/>
+
+  <!-- Small Label -->
+
+  <text
+      x="460"
+      y="170"
+      fill="#7AA2F7"
+      font-size="22"
+      font-family="Segoe UI, Arial"
+      letter-spacing="4">
+
+      SOFTWARE DEVELOPER
+
+  </text>
 
   <!-- Name -->
 
   <text
-      x="390"
-      y="165"
+      x="460"
+      y="250"
       fill="white"
-      font-size="58"
+      font-size="64"
       font-family="Segoe UI, Arial"
       font-weight="700">
 
@@ -59,28 +112,14 @@
 
   </text>
 
-  <!-- Role -->
-
-  <text
-      x="390"
-      y="215"
-      fill="#93C5FD"
-      font-size="26"
-      font-family="Segoe UI, Arial">
-
-      Software Developer • Open Source Contributor
-
-  </text>
-
   <!-- Motto -->
 
   <text
-      x="390"
-      y="295"
-      fill="white"
-      font-size="36"
-      font-family="Segoe UI, Arial"
-      font-weight="600">
+      x="460"
+      y="325"
+      fill="#E5E7EB"
+      font-size="34"
+      font-family="Segoe UI, Arial">
 
       Building software that solves real problems.
 
@@ -89,24 +128,43 @@
   <!-- Divider -->
 
   <rect
-      x="390"
-      y="330"
+      x="460"
+      y="355"
       width="520"
       height="4"
       rx="2"
-      fill="url(#accent)"/>
+      fill="url(#line)"/>
 
   <!-- Tags -->
 
-  <text
-      x="390"
-      y="385"
-      fill="#CBD5E1"
-      font-size="24"
-      font-family="Segoe UI, Arial">
+  <g font-family="Segoe UI, Arial"
+     font-size="24"
+     fill="#CBD5E1">
 
-      Python   •   AI   •   Software Engineering   •   GitHub
+    <text x="460" y="420">Python</text>
 
-  </text>
+    <circle cx="560" cy="412" r="4" fill="#7AA2F7"/>
+
+    <text x="585" y="420">Open Source</text>
+
+    <circle cx="760" cy="412" r="4" fill="#7AA2F7"/>
+
+    <text x="785" y="420">Artificial Intelligence</text>
+
+    <circle cx="1115" cy="412" r="4" fill="#7AA2F7"/>
+
+    <text x="1140" y="420">Software Engineering</text>
+
+  </g>
+
+  <!-- Bottom Accent -->
+
+  <rect
+      x="120"
+      y="520"
+      width="1360"
+      height="2"
+      fill="url(#line)"
+      opacity="0.6"/>
 
 </svg>
