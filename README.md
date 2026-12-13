@@ -5,8 +5,7 @@
 
 
 
-## 💻 Software Developer | Open Source Contributor
-
+## 💻 Software Developer
 
 I build software, explore Artificial Intelligence,
 and create practical projects with Python.
@@ -14,9 +13,7 @@ and create practical projects with Python.
 I enjoy learning new technologies,
 solving problems and contributing to the developer community.
 
-
-
----
+Want to explore the latest in programming? Follow me. 😉
 
 ## 🚀 About Me
 
@@ -29,16 +26,3 @@ solving problems and contributing to the developer community.
 
 
 
----
-
-## 🧠 Current Focus
-
-
-```text
-Python              ██████████ 90%
-
-Artificial AI       ████████░░ 80%
-
-Open Source         ███████░░░ 70%
-
-Automation          ████████░░ 80%
