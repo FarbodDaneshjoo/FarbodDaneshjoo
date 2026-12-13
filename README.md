@@ -6,6 +6,6 @@
 
 I build software, explore AI, and create practical projects with Python.
 
-I enjoy learning new technologies, solving problems, and sharing my knowledge.
+I enjoy learning new technologies, solving problems and sharing my knowledge.
 
 Always learning. Always building. Always exploring. 🚀
